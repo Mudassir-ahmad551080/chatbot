@@ -29,8 +29,8 @@ const Answe = ({ ans, type }) => {
 
   return (
     <motion.div
-      className={`rounded-lg my-2 w-fit max-w-full px-4 py-2 break-words ${
-        isQuestion ? 'self-end bg-indigo-600 text-center' : 'self-start text-left '
+      className={`rounded-lg my-2 w-fit max-w-full px-3 py-2 break-words ${
+        isQuestion ? 'self-end bg-indigo-600 rounded-tl-4xl rounded-br-3xl text-center' : 'self-start text-left '
       }`}
       initial={{ opacity: 0, y: 10 }}
       animate={{ opacity: 1, y: 0 }}

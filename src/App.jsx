@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import Answe from './component/Answe';
+import Answer from './component/Answer.jsx';
 
 const App = () => {
   const [query, setQuery] = useState('');
@@ -10,7 +10,7 @@ const App = () => {
     return saved ? JSON.parse(saved) : [];
   });
 
-  const API_KEY = "AIzaSyD2QQk69MRNu2msBe050Dne9bgeUY2YNW0";
+  const API_KEY = import.meta.env.REACT_GEMINI_API_KEY || "AIzaSyD2QQk69MRNu2msBe050Dne9bgeUY2YNW0";
   const URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${API_KEY}`;
 
   useEffect(() => {
@@ -110,7 +110,7 @@ const App = () => {
         {/* Output */}
         <div id="mydiv" className="w-full max-w-2xl space-y-3">
           {result.map((item, index) => (
-            <Answe key={index} ans={item.text} type={item.type} />
+            <Answer key={index} ans={item.text} type={item.type} />
           ))}
         </div>
 
