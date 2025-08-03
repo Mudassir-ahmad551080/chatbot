@@ -10,7 +10,7 @@ const App = () => {
     return saved ? JSON.parse(saved) : [];
   });
 
-  const API_KEY = import.meta.env.REACT_GEMINI_API_KEY || "AIzaSyD2QQk69MRNu2msBe050Dne9bgeUY2YNW0";
+  const API_KEY = import.meta.env.VITE_GEMINI_API_KEY || "AIzaSyD2QQk69MRNu2msBe050Dne9bgeUY2YNW0";
   const URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${API_KEY}`;
 
   useEffect(() => {

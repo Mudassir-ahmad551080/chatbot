@@ -14,7 +14,7 @@ const extractCode = (text) => {
   return cleaned.trim();
 };
 
-const Answe = ({ ans, type }) => {
+const Answer = ({ ans, type }) => {
   const [isCode, setIsCode] = useState(false);
   const [cleanedAns, setCleanedAns] = useState('');
 
@@ -47,4 +47,4 @@ const Answe = ({ ans, type }) => {
   );
 };
 
-export default Answe;
+export default Answer;
