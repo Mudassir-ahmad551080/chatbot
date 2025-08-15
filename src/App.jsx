@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import Answer from './component/Answer.jsx';
+import Answer from './components/Answer.jsx';
 
 const App = () => {
   const [query, setQuery] = useState('');
@@ -17,9 +17,11 @@ const App = () => {
     localStorage.setItem('chatHistory', JSON.stringify(history));
   }, [history]);
 
+  
+
   async function askQuestion() {
     if (!query.trim()) return;
-
+     setQuery('')
     const payload = {
       contents: [{ parts: [{ text: query }] }]
     };
